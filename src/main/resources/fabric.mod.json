@@ -1,0 +1,4 @@
+{"schemaVersion":1,"id":"redclient","version":"2.0.0","name":"RedClient","icon":"assets/redclient/icon.png","environment":"client",
+ "entrypoints":{"client":["de.redclient.RedClient"]},
+ "mixins":["redclient.mixins.json"],
+ "depends":{"minecraft":"1.21.11","fabricloader":">=0.16.0","fabric-api":"*"}}

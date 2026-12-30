@@ -1,0 +1,3 @@
+{"required":true,"package":"de.redclient.mixin","compatibilityLevel":"JAVA_21",
+ "client":["ParticleMixin","ZoomMixin","MouseMixin","OverlayAccessor","NameMixin","LabelMixin","HudMixin","DropMixin","CrystalMixin","CrystalStateMixin"],
+ "injectors":{"defaultRequire":1}}
